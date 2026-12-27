@@ -3,6 +3,8 @@
 # GPT Assistants Playground in Gradio
 The GPT Assistants Playground is designed to showcase the building, testing, and usage of GPT Assistants in a playground setting. This project aims to help users learn how to consume the Assistants API by demonstrating multi-modal interface that can be extended and integrated into your own applications.
 
+> **Free video courses:** [AI Agents Explained for Students](https://micheal-lanham.com/courses/ai-agents-explained-for-students/) (starts 1 January 2027) and [Learn AI Filmmaking](https://micheal-lanham.com/courses/learn-ai-filmmaking/), on YouTube at [The Bearded AI Guy](https://www.youtube.com/@bearded-ai-guy).
+
 ![Stars](https://img.shields.io/github/stars/cxbxmxcx/GPTAssistantsPlayground)
 ![Forks](https://img.shields.io/github/forks/cxbxmxcx/GPTAssistantsPlayground)
 ![Issues](https://img.shields.io/github/issues/cxbxmxcx/GPTAssistantsPlayground)
